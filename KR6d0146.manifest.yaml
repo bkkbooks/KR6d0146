@@ -1,0 +1,81 @@
+canonical_identifier: bkk:krp/KR6d0146/v1
+canonical_location: https://kanripo.org/bkk/KR6d0146/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 四念處
+  identifiers:
+    alt_id:
+    - T46n1918
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T46/T46n1918.xml
+    old_id: T46n1918
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0146_000.yaml, hash: 'sha256:9556d3c17eef26bce2abc53a58366373ea1dd38932965a35c5f536e9cf33c3ab'}
+  - {seq: 1, filename: KR6d0146_001.yaml, hash: 'sha256:b8c438f2738360d714d76439941c5d5a724067034db1fef67739d5f245a5fb7b'}
+  - {seq: 2, filename: KR6d0146_002.yaml, hash: 'sha256:7a450278d8032d98b023ee02ecdad5caddfdba1258c4245a7d9f86ab7518905e'}
+  - {seq: 3, filename: KR6d0146_003.yaml, hash: 'sha256:8a39cdbb733991751cc9e590eeeacd393cf984cb365ee2a38e73daa7c75b56a5'}
+  - {seq: 4, filename: KR6d0146_004.yaml, hash: 'sha256:189214a37156e00a5dbaccc83d2fc4528680956e4ec1e1be496a44d8c6058924'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6d0146_001.markers.yaml, hash: 'sha256:8a30c5b79977e0e570ca4c67fadc105c4d32b19d669332951279673e761614db'}
+  - {seq: 2, role: markers, filename: assets/KR6d0146_002.markers.yaml, hash: 'sha256:b70dde470571897873c9e32ff6d98473e73971ad54be5908270aa83ea08b5a8e'}
+  - {seq: 3, role: markers, filename: assets/KR6d0146_003.markers.yaml, hash: 'sha256:194e06a237efccd1f4436eef8fab8c23b9ec76a05cbb214d76b69be8371e6ddd'}
+  - {seq: 4, role: markers, filename: assets/KR6d0146_004.markers.yaml, hash: 'sha256:986d8d87ec37d17290778029382ce6f212c9e1344d45028369e0132b02a8975e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0146_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 10795
+  label: 四念處卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0146_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 5684
+  label: 四念處卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0146_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 9189
+  label: 四念處卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0146_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 9815
+  label: 四念處卷第四
+  type: juan
+  level: 1
+hash: sha256:e7f6a6154e7d2a1b9f657a39159dc1723d5c898f98b957986a05bf2e9013b62a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

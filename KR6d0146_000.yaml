@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6d0146/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 四念處
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T46/T46n1918.xml
+    old_id: T46n1918
+hash: sha256:9556d3c17eef26bce2abc53a58366373ea1dd38932965a35c5f536e9cf33c3ab
